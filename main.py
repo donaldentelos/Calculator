@@ -1,4 +1,3 @@
-
 import calculator
 
 
@@ -25,7 +24,7 @@ def main():
             "2": calculator.subtract,
             "3": calculator.multiply,
             "4": calculator.divide,
-            "5": calculator.modulus
+            "5": calculator.modulus,
         }
 
         if choice not in operations:
